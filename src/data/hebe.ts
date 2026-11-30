@@ -27,7 +27,7 @@ export const hebe: ProjectContent = {
     {title: 'Improve Pi agent with AlphaHebe', images: [{src: '/img/hebe/pi-only-final-best-bars.png', caption: 'Pi-only final best-so-far results: mean and sample standard deviation over seeds 0, 1 and 2, including the verified initial solution. Fixed Pi is gray and Hebe methods use green shades; axis breaks mark truncated y-axes.'}]},
     {title: 'Improve AlphaApollo with AlphaHebe', images: [
       {src: '/img/hebe/agent-ecosystem.svg', caption: 'AlphaApollo runs the agent, AlphaDiana measures its performance, and AlphaHebe optimizes the harness or model. All three share AlphaCore.'},
-      {src: '/img/hebe/apollo-best-bars.png', caption: 'Apollo recorded best results: mean and sample standard deviation over three seeds from the 28 November 2026, 00:40 HKT snapshot, including unfinished runs. The fixed baseline is gray and Hebe methods use green shades; axis breaks mark truncated y-axes.'},
+      {src: '/img/hebe/apollo-best-bars.png', caption: 'Apollo recorded best results: mean and sample standard deviation over three seeds from the 28 November 2026, 00:40 HKT snapshot. The fixed baseline is gray and Hebe methods use green shades; axis breaks mark truncated y-axes.'},
     ]},
   ],
   startTitle: 'Run examples',
