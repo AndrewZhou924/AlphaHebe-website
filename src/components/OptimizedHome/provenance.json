@@ -1,0 +1,26 @@
+{
+  "input_archive": "alpha-three-websites.zip",
+  "input_html": "alphahebe-website.html",
+  "input_html_sha256": "906abf79b7f9f58fbb27397b98916d1d4e2d22ddfdec9655596c8bfec6aef30f",
+  "pr_head": "45730abf0c50dfd42ae0f622a0d3f5b134bc3333",
+  "images": [
+    {
+      "file": "static/img/optimized/figure-1.webp",
+      "sha256": "00e9a8f498d056d604d56f44b514fc661b4d3277c1583053ca9ddfeb2b12ad1a"
+    },
+    {
+      "file": "static/img/optimized/figure-2.webp",
+      "sha256": "5ac6b3e77035d7e665146b82809a18681acd4b0f07797dcffee94d68f03175ef"
+    }
+  ],
+  "native_results": {
+    "implementation": "Inline HTML/SVG, preserving both original three-panel figures",
+    "data": "results-figure-data.json",
+    "source_revision": "646291b12e143434a5e47195e2353e2c0e50d2e1",
+    "bars": 36,
+    "mean_labels": "Copied without numerical changes from the original figures.",
+    "error_bars": "Geometric tracing of the original PNG whisker caps (about ±0.5 px in the 1800×538 viewBox); no SD or seed values were reconstructed.",
+    "authorization": "User explicitly requested tracing the existing figures without replacing data.",
+    "original_images": "Retained as source evidence and for the historical page; optimized result figures no longer embed rasters."
+  }
+}

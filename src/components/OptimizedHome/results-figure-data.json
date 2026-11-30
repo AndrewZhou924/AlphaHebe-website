@@ -1,0 +1,996 @@
+{
+  "coordinateSystem": {
+    "width": 1800,
+    "height": 538,
+    "origin": "top-left",
+    "x": "right",
+    "y": "down"
+  },
+  "provenance": {
+    "sourceRevision": "646291b12e143434a5e47195e2353e2c0e50d2e1",
+    "method": "Exact RGB connected-component masks from original PNG, scaled to WebP coordinates. Whisker cap centerlines are geometric approximations (normally <=0.5 target px); merged tiny caps are noted. No standard deviations or seed values were reconstructed.",
+    "userInstruction": "Trace the existing figures without changing their data; preserve the original chart structure."
+  },
+  "pi": {
+    "title": "Pi-only final best-so-far results",
+    "source": {
+      "file": "static/img/hebe/pi-only-final-best-bars.png",
+      "sha256": "a9f2dae79cbe87e1e11a9fa0df07644aaab0f2e4cd4d5e81f47c7ba1487e5077",
+      "url": "https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/assets/pi-only-final-best-bars.png"
+    },
+    "panels": [
+      {
+        "key": "circle-packing",
+        "title": "Circle Packing ↑",
+        "axisLabel": "Best radius sum",
+        "min": 2.5,
+        "max": 2.665,
+        "axis": {
+          "left": 117.115,
+          "right": 577.345,
+          "top": 96.642,
+          "bottom": 408.673,
+          "width": 460.23,
+          "height": 312.031
+        },
+        "tickDecimals": 2,
+        "ticks": [
+          {
+            "value": 2.66,
+            "y": 106.283
+          },
+          {
+            "value": 2.64,
+            "y": 143.906
+          },
+          {
+            "value": 2.62,
+            "y": 181.998
+          },
+          {
+            "value": 2.6,
+            "y": 219.621
+          },
+          {
+            "value": 2.58,
+            "y": 257.713
+          },
+          {
+            "value": 2.56,
+            "y": 295.336
+          },
+          {
+            "value": 2.54,
+            "y": 333.428
+          },
+          {
+            "value": 2.52,
+            "y": 371.051
+          },
+          {
+            "value": 2.5,
+            "y": 408.673
+          }
+        ],
+        "best": 3,
+        "bars": [
+          {
+            "method": "Fixed Pi",
+            "mean": 2.5866,
+            "color": "#999999",
+            "x": 162.503,
+            "centerY": 245.486,
+            "rect": {
+              "left": 136.399,
+              "top": 243.605,
+              "width": 51.738,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              207.158,
+              283.814
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "GEPA",
+            "mean": 2.5875,
+            "color": "#c2e0c6",
+            "x": 236.347,
+            "centerY": 243.605,
+            "rect": {
+              "left": 211.184,
+              "top": 242.664,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              167.655,
+              319.555
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "Meta-Harness",
+            "mean": 2.6009,
+            "color": "#93c69a",
+            "x": 310.191,
+            "centerY": 218.21,
+            "rect": {
+              "left": 285.498,
+              "top": 217.269,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              153.546,
+              282.873
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "AFlow",
+            "mean": 2.6089,
+            "color": "#62ad75",
+            "x": 384.505,
+            "centerY": 203.396,
+            "rect": {
+              "left": 359.342,
+              "top": 202.691,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              154.017,
+              252.775
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "SkillOpt",
+            "mean": 2.6056,
+            "color": "#348b53",
+            "x": 458.349,
+            "centerY": 209.274,
+            "rect": {
+              "left": 433.185,
+              "top": 208.804,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              144.611,
+              273.938
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "TextGrad",
+            "mean": 2.5835,
+            "color": "#166a3b",
+            "x": 532.192,
+            "centerY": 251.129,
+            "rect": {
+              "left": 507.029,
+              "top": 250.659,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              136.146,
+              366.113
+            ],
+            "overlappingCaps": false
+          }
+        ]
+      },
+      {
+        "key": "third-autocorrelation",
+        "title": "Third autocorrelation ↓",
+        "axisLabel": "Best C₃",
+        "min": 1.32,
+        "max": 2.04,
+        "axis": {
+          "left": 715.391,
+          "right": 1175.621,
+          "top": 96.642,
+          "bottom": 408.673,
+          "width": 460.23,
+          "height": 312.031
+        },
+        "tickDecimals": 1,
+        "ticks": [
+          {
+            "value": 2,
+            "y": 114.278
+          },
+          {
+            "value": 1.9,
+            "y": 157.544
+          },
+          {
+            "value": 1.8,
+            "y": 200.809
+          },
+          {
+            "value": 1.7,
+            "y": 244.075
+          },
+          {
+            "value": 1.6,
+            "y": 287.341
+          },
+          {
+            "value": 1.5,
+            "y": 331.077
+          },
+          {
+            "value": 1.4,
+            "y": 374.343
+          }
+        ],
+        "best": 4,
+        "bars": [
+          {
+            "method": "Fixed Pi",
+            "mean": 1.4866,
+            "color": "#999999",
+            "x": 760.779,
+            "centerY": 336.72,
+            "rect": {
+              "left": 734.675,
+              "top": 335.309,
+              "width": 51.738,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              322.847,
+              350.594
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "GEPA",
+            "mean": 1.4749,
+            "color": "#c2e0c6",
+            "x": 834.622,
+            "centerY": 341.893,
+            "rect": {
+              "left": 809.459,
+              "top": 341.423,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              336.955,
+              346.831
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "Meta-Harness",
+            "mean": 1.4808,
+            "color": "#93c69a",
+            "x": 908.466,
+            "centerY": 339.307,
+            "rect": {
+              "left": 883.303,
+              "top": 338.601,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              333.663,
+              344.95
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "AFlow",
+            "mean": 1.6527,
+            "color": "#62ad75",
+            "x": 982.31,
+            "centerY": 265.003,
+            "rect": {
+              "left": 957.147,
+              "top": 264.297,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              134.735,
+              395.27
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "SkillOpt",
+            "mean": 1.4692,
+            "color": "#348b53",
+            "x": 1056.154,
+            "centerY": 344.48,
+            "rect": {
+              "left": 1031.461,
+              "top": 343.774,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              340.247,
+              348.712
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "TextGrad",
+            "mean": 1.6545,
+            "color": "#166a3b",
+            "x": 1130.468,
+            "centerY": 264.062,
+            "rect": {
+              "left": 1105.304,
+              "top": 263.357,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              134.265,
+              393.859
+            ],
+            "overlappingCaps": false
+          }
+        ]
+      },
+      {
+        "key": "finite-sets",
+        "title": "Sums / differences of finite sets ↑",
+        "axisLabel": "Best C₆",
+        "min": 1,
+        "max": 1.16,
+        "axis": {
+          "left": 1313.196,
+          "right": 1773.896,
+          "top": 96.642,
+          "bottom": 408.673,
+          "width": 460.7,
+          "height": 312.031
+        },
+        "tickDecimals": 2,
+        "ticks": [
+          {
+            "value": 1.16,
+            "y": 97.113
+          },
+          {
+            "value": 1.14,
+            "y": 135.911
+          },
+          {
+            "value": 1.12,
+            "y": 174.944
+          },
+          {
+            "value": 1.1,
+            "y": 213.977
+          },
+          {
+            "value": 1.08,
+            "y": 253.01
+          },
+          {
+            "value": 1.06,
+            "y": 292.044
+          },
+          {
+            "value": 1.04,
+            "y": 331.077
+          },
+          {
+            "value": 1.02,
+            "y": 370.11
+          },
+          {
+            "value": 1,
+            "y": 408.673
+          }
+        ],
+        "best": 4,
+        "bars": [
+          {
+            "method": "Fixed Pi",
+            "mean": 1.1142,
+            "color": "#999999",
+            "x": 1359.054,
+            "centerY": 186.466,
+            "rect": {
+              "left": 1332.95,
+              "top": 184.82,
+              "width": 51.267,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              170.947,
+              201.985
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "GEPA",
+            "mean": 1.1097,
+            "color": "#c2e0c6",
+            "x": 1432.898,
+            "centerY": 195.401,
+            "rect": {
+              "left": 1407.735,
+              "top": 194.696,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              194.931,
+              195.872
+            ],
+            "overlappingCaps": true
+          },
+          {
+            "method": "Meta-Harness",
+            "mean": 1.1102,
+            "color": "#93c69a",
+            "x": 1506.742,
+            "centerY": 194.226,
+            "rect": {
+              "left": 1481.578,
+              "top": 193.285,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              192.58,
+              195.872
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "AFlow",
+            "mean": 1.0787,
+            "color": "#62ad75",
+            "x": 1580.585,
+            "centerY": 255.597,
+            "rect": {
+              "left": 1555.422,
+              "top": 254.892,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              130.032,
+              381.162
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "SkillOpt",
+            "mean": 1.1168,
+            "color": "#348b53",
+            "x": 1654.429,
+            "centerY": 181.293,
+            "rect": {
+              "left": 1629.266,
+              "top": 180.587,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              169.066,
+              193.52
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "TextGrad",
+            "mean": 1.1129,
+            "color": "#166a3b",
+            "x": 1728.273,
+            "centerY": 189.052,
+            "rect": {
+              "left": 1703.109,
+              "top": 188.112,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              181.293,
+              196.812
+            ],
+            "overlappingCaps": false
+          }
+        ]
+      }
+    ]
+  },
+  "apollo": {
+    "title": "Apollo recorded best results with AlphaHebe",
+    "source": {
+      "file": "static/img/hebe/apollo-best-bars.png",
+      "sha256": "3036b7e5d85219f2b4dc32e36c1549555e3df17cf14ff09890b11b8daa9b2df6",
+      "url": "https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/assets/apollo-best-bars.png"
+    },
+    "panels": [
+      {
+        "key": "circle-packing",
+        "title": "Circle Packing ↑",
+        "axisLabel": "Best radius sum",
+        "min": 2.5,
+        "max": 2.66,
+        "axis": {
+          "left": 117.115,
+          "right": 577.345,
+          "top": 96.642,
+          "bottom": 408.673,
+          "width": 460.23,
+          "height": 312.031
+        },
+        "tickDecimals": 2,
+        "ticks": [
+          {
+            "value": 2.66,
+            "y": 97.113
+          },
+          {
+            "value": 2.64,
+            "y": 135.911
+          },
+          {
+            "value": 2.62,
+            "y": 174.944
+          },
+          {
+            "value": 2.6,
+            "y": 213.977
+          },
+          {
+            "value": 2.58,
+            "y": 253.01
+          },
+          {
+            "value": 2.56,
+            "y": 292.044
+          },
+          {
+            "value": 2.54,
+            "y": 331.077
+          },
+          {
+            "value": 2.52,
+            "y": 370.11
+          },
+          {
+            "value": 2.5,
+            "y": 408.673
+          }
+        ],
+        "best": 2,
+        "bars": [
+          {
+            "method": "Fixed Apollo",
+            "mean": 2.5779,
+            "color": "#999999",
+            "x": 162.503,
+            "centerY": 257.243,
+            "rect": {
+              "left": 136.399,
+              "top": 255.362,
+              "width": 51.738,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              192.58,
+              321.906
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "GEPA",
+            "mean": 2.5909,
+            "color": "#c2e0c6",
+            "x": 236.347,
+            "centerY": 231.848,
+            "rect": {
+              "left": 211.184,
+              "top": 231.378,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              141.789,
+              321.906
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "Meta-Harness",
+            "mean": 2.6074,
+            "color": "#93c69a",
+            "x": 310.191,
+            "centerY": 199.399,
+            "rect": {
+              "left": 285.498,
+              "top": 198.928,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              165.303,
+              233.494
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "AFlow",
+            "mean": 2.6004,
+            "color": "#62ad75",
+            "x": 384.505,
+            "centerY": 213.272,
+            "rect": {
+              "left": 359.342,
+              "top": 212.566,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              155.898,
+              270.646
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "SkillOpt",
+            "mean": 2.5783,
+            "color": "#348b53",
+            "x": 458.349,
+            "centerY": 256.538,
+            "rect": {
+              "left": 433.185,
+              "top": 255.832,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              181.763,
+              331.312
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "TextGrad",
+            "mean": 2.5769,
+            "color": "#166a3b",
+            "x": 532.192,
+            "centerY": 259.124,
+            "rect": {
+              "left": 507.029,
+              "top": 258.654,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              186.466,
+              331.782
+            ],
+            "overlappingCaps": false
+          }
+        ]
+      },
+      {
+        "key": "third-autocorrelation",
+        "title": "Third autocorrelation ↓",
+        "axisLabel": "Best C₃",
+        "min": 1.43,
+        "max": 1.62,
+        "axis": {
+          "left": 715.391,
+          "right": 1175.621,
+          "top": 96.642,
+          "bottom": 408.673,
+          "width": 460.23,
+          "height": 312.031
+        },
+        "tickDecimals": 3,
+        "ticks": [
+          {
+            "value": 1.6,
+            "y": 129.797
+          },
+          {
+            "value": 1.575,
+            "y": 170.712
+          },
+          {
+            "value": 1.55,
+            "y": 211.626
+          },
+          {
+            "value": 1.525,
+            "y": 253.01
+          },
+          {
+            "value": 1.5,
+            "y": 293.925
+          },
+          {
+            "value": 1.475,
+            "y": 334.839
+          },
+          {
+            "value": 1.45,
+            "y": 376.224
+          }
+        ],
+        "best": 4,
+        "bars": [
+          {
+            "method": "Fixed Apollo",
+            "mean": 1.4977,
+            "color": "#999999",
+            "x": 760.779,
+            "centerY": 297.687,
+            "rect": {
+              "left": 734.675,
+              "top": 296.276,
+              "width": 51.738,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              202.926,
+              392.448
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "GEPA",
+            "mean": 1.4729,
+            "color": "#c2e0c6",
+            "x": 834.622,
+            "centerY": 338.601,
+            "rect": {
+              "left": 809.459,
+              "top": 338.131,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              323.317,
+              353.885
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "Meta-Harness",
+            "mean": 1.4731,
+            "color": "#93c69a",
+            "x": 908.466,
+            "centerY": 338.366,
+            "rect": {
+              "left": 883.303,
+              "top": 337.661,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              324.728,
+              352.004
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "AFlow",
+            "mean": 1.4792,
+            "color": "#62ad75",
+            "x": 982.31,
+            "centerY": 328.255,
+            "rect": {
+              "left": 957.147,
+              "top": 327.785,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              294.16,
+              362.351
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "SkillOpt",
+            "mean": 1.4648,
+            "color": "#348b53",
+            "x": 1056.154,
+            "centerY": 352.004,
+            "rect": {
+              "left": 1031.461,
+              "top": 351.299,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              346.361,
+              357.648
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "TextGrad",
+            "mean": 1.5171,
+            "color": "#166a3b",
+            "x": 1130.468,
+            "centerY": 266.178,
+            "rect": {
+              "left": 1105.304,
+              "top": 265.238,
+              "width": 49.856,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              144.141,
+              388.216
+            ],
+            "overlappingCaps": false
+          }
+        ]
+      },
+      {
+        "key": "finite-sets",
+        "title": "Sums / differences of finite sets ↑",
+        "axisLabel": "Best C₆",
+        "min": 1.1,
+        "max": 1.128,
+        "axis": {
+          "left": 1313.196,
+          "right": 1773.896,
+          "top": 96.642,
+          "bottom": 408.673,
+          "width": 460.7,
+          "height": 312.031
+        },
+        "tickDecimals": 3,
+        "ticks": [
+          {
+            "value": 1.125,
+            "y": 130.267
+          },
+          {
+            "value": 1.12,
+            "y": 185.76
+          },
+          {
+            "value": 1.115,
+            "y": 241.724
+          },
+          {
+            "value": 1.11,
+            "y": 297.217
+          },
+          {
+            "value": 1.105,
+            "y": 353.18
+          },
+          {
+            "value": 1.1,
+            "y": 408.673
+          }
+        ],
+        "best": 1,
+        "bars": [
+          {
+            "method": "Fixed Apollo",
+            "mean": 1.1097,
+            "color": "#999999",
+            "x": 1359.054,
+            "centerY": 301.449,
+            "rect": {
+              "left": 1332.95,
+              "top": 299.568,
+              "width": 51.267,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              298.863,
+              304.036
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "GEPA",
+            "mean": 1.1148,
+            "color": "#c2e0c6",
+            "x": 1432.898,
+            "centerY": 243.84,
+            "rect": {
+              "left": 1407.735,
+              "top": 243.135,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              144.141,
+              343.539
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "Meta-Harness",
+            "mean": 1.1096,
+            "color": "#93c69a",
+            "x": 1506.742,
+            "centerY": 301.92,
+            "rect": {
+              "left": 1481.578,
+              "top": 300.979,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              300.274,
+              303.566
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "AFlow",
+            "mean": 1.1098,
+            "color": "#62ad75",
+            "x": 1580.585,
+            "centerY": 300.274,
+            "rect": {
+              "left": 1555.422,
+              "top": 299.568,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              297.922,
+              302.625
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "SkillOpt",
+            "mean": 1.1126,
+            "color": "#348b53",
+            "x": 1654.429,
+            "centerY": 269,
+            "rect": {
+              "left": 1629.266,
+              "top": 268.059,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              233.024,
+              304.976
+            ],
+            "overlappingCaps": false
+          },
+          {
+            "method": "TextGrad",
+            "mean": 1.1095,
+            "color": "#166a3b",
+            "x": 1728.273,
+            "centerY": 302.625,
+            "rect": {
+              "left": 1703.109,
+              "top": 301.92,
+              "width": 50.327,
+              "bottom": 408.673
+            },
+            "whiskerY": [
+              302.625,
+              302.625
+            ],
+            "overlappingCaps": true
+          }
+        ]
+      }
+    ]
+  }
+}
