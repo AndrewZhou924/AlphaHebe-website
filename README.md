@@ -1,6 +1,6 @@
 # AlphaHebe website
 
-Docusaurus 3.9.2 / React 19. The homepage uses the P paired template shared with Apollo/Diana, with the original green H vector logo, a split title/code hero and rounded panels. The A typography layout is maintained as a separate review proposal.
+Docusaurus 3.9.2 / React 19. This review branch proposes the A typography homepage, with Newsreader prose and the original green H vector logo. Main retains the approved P paired layout. Compare this branch's `/` (A) with `/p-preview/` (P); both use the same current release data. Keep this proposal unmerged until design review.
 
 ## Development
 
