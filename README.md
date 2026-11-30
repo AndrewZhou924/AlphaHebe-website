@@ -1,6 +1,6 @@
 # AlphaHebe website
 
-Docusaurus 3.9.2 / React 19. Reuses the Apollo/Diana identity template with the original green H vector logo. This is a review candidate, not a deployed site.
+Docusaurus 3.9.2 / React 19. The homepage uses the P paired template shared with Apollo/Diana, with the original green H vector logo, a split title/code hero and rounded panels. The A typography layout is maintained as a separate review proposal.
 
 ## Development
 
@@ -12,4 +12,4 @@ Public content source: https://github.com/tmlr-group/AlphaHebe/tree/646291b12e14
 
 Update `src/data/hebe.ts` from the public release README and copy original figures into `static/img/hebe/`. Preserve experiment qualifiers (Apollo's November 28 snapshot includes unfinished runs), commands and license links. No private draft, invented paper/citation or experimental claims are included. The lifecycle, features, results and examples are separate data fields; future reviewed GUI media can use the optional showcase component.
 
-The repository was empty and had no existing contribution policy, framework, PR template or deployment requirements. The initial main commit only establishes a review base; the complete site is proposed in a feature PR. Browser visual checks were performed on the identical local template before migration; the standalone package requires reviewer visual acceptance before publishing.
+The repository was empty and had no existing contribution policy, framework, PR template or deployment requirements. No domain or hosting workflow is provisioned by this change. Browser validation covers the standalone P build, mobile and desktop layouts, image enlargement, example switching and source command preservation. See VALIDATION.md for details.

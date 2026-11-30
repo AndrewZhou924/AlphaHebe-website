@@ -2,7 +2,7 @@ import type {ProjectContent} from './celestial';
 
 // Public README checked 2026-11-30; content/assets pinned to 646291b12e143434a5e47195e2353e2c0e50d2e1.
 const repo = 'https://github.com/tmlr-group/AlphaHebe';
-const doc = (path: string) => `${repo}/blob/main/docs/${path}`;
+const doc = (path: string) => `${repo}/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/${path}`;
 export const hebe: ProjectContent = {
   id: 'hebe', name: 'AlphaHebe',
   subtitle: 'Agent harness and model optimization from task feedback.',

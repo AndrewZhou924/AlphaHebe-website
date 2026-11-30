@@ -357,6 +357,7 @@
 /* VS Code Dark+ palette, scoped to preview code only. Prism's token styles are
    inline, so these overrides intentionally take precedence in this wrapper. */
 .editorCode { min-width: 0; margin-top: 12px; border-radius: 6px; overflow: hidden; }
+.paired .editorCode pre { background: #1e1e1e !important; color: #d4d4d4 !important; }
 .codePanel > .editorCode { margin: 0; border-radius: 0; }
 .editorCode :global(.theme-code-block) { --prism-color: #d4d4d4 !important; --prism-background-color: #1e1e1e !important; background: #1e1e1e; color: #d4d4d4; margin: 0; box-shadow: none; }
 .identity .editorCode pre { font: 14px/1.75 ui-monospace, SFMono-Regular, Consolas, monospace !important; background: #1e1e1e !important; color: #d4d4d4 !important; padding: 18px 22px; white-space: pre; overflow: auto; max-height: 520px; }

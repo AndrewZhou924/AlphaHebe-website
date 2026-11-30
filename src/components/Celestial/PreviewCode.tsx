@@ -15,7 +15,7 @@ Prism.languages.bibtex ??= {
 };
 
 /** Docusaurus owns tokenization, escaping and copying; colors are preview-scoped. */
-export default function PreviewCode({code, language}: {code: string; language: string}) {
+export default function PreviewCode({code, language, showTitle = true}: {code: string; language: string; showTitle?: boolean}) {
   const title = ({bash: 'Bash', python: 'Python', bibtex: 'BibTeX'} as Record<string, string>)[language] ?? language;
-  return <div className={styles.editorCode}><CodeBlock language={language} title={title}>{code}</CodeBlock></div>;
+  return <div className={styles.editorCode}><CodeBlock language={language} title={showTitle ? title : undefined}>{code}</CodeBlock></div>;
 }

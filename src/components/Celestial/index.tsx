@@ -45,8 +45,6 @@ export default function Celestial({content: c, layout = 'research'}: {content: P
   const page = useRef<HTMLElement>(null);
   useInteractivePage(interactive, page);
   const paired = layout === 'paired' || identity;
-  const apolloRouteUnused = interactive ? '/interactive-apollo-preview' : identity ? '/identity-apollo-preview' : paired ? '/paired-apollo-preview' : '/solar-preview';
-  const dianaRouteUnused = interactive ? '/interactive-diana-preview' : identity ? '/identity-diana-preview' : paired ? '/paired-diana-preview' : '/lunar-preview';
   const apolloRoute = 'https://alphaapollo.org/';
   const dianaRoute = 'https://alphadiana.org/';
   // Reuse the reviewed examples rather than maintain a second set of commands.
@@ -58,7 +56,7 @@ export default function Celestial({content: c, layout = 'research'}: {content: P
   }
   return <Layout title={c.subtitle} description={c.subtitle} noFooter>
     <Head><body className="celestial-preview"/></Head>
-    <main ref={page} className={`${styles.site} ${paired ? styles.paired : ''} ${identity ? styles.identity : ''} ${interactive ? styles.interactive : ''}`} data-project={c.id}>
+    <main ref={page} className={`${styles.site} ${paired ? styles.paired : ''} ${identity ? styles.identity : ''} ${interactive ? styles.interactive : ''}`} data-project={c.id} data-variant={identity ? 'A' : 'P'}>
       {interactive && <div className={styles.readProgress} aria-hidden="true"/>}
       <a className={styles.skip} href="#overview">Skip to content</a>
       <header className={styles.header}>
@@ -74,7 +72,7 @@ export default function Celestial({content: c, layout = 'research'}: {content: P
           {paired ? <>{identity ? <h2 className={styles.identitySubtitle}>{c.subtitle}</h2> : <><h1>{c.subtitle}</h1><p className={styles.heroLead}>{c.intro.split('. ')[0]}.</p></>}</> : <><h1>{c.name}</h1><h2>{c.subtitle}</h2></>}
           <div className={styles.actions}>{c.paper && <a className={styles.primary} href={c.paper}>Paper</a>}<a className={!c.paper ? styles.primary : undefined} href={c.code}>GitHub</a><a href={c.docs}>Documentation</a></div>
         </div>
-        {paired && !identity && <div className={styles.heroTerminal}><div className={styles.terminalTitle}>{heroExample.title}</div><CodeBlock language={heroExample.language}>{heroCode}</CodeBlock><a href="#start">Installation and full example</a></div>}
+        {paired && !identity && <div className={styles.heroTerminal}><div className={styles.terminalTitle}>{heroExample.title}</div><PreviewCode language={heroExample.language} code={heroCode} showTitle={false}/><a href="#start">Installation and prerequisites</a></div>}
       </section>}
 
       {paired && !interactive && c.stages.length > 0 && <nav className={styles.componentCards} aria-label="System components">{c.stages.map(s => <a key={s.short} href="#explore" onClick={() => setActive(c.stages.indexOf(s))}><h2>{s.short}</h2><p>{s.description}</p></a>)}</nav>}
