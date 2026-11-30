@@ -174,19 +174,18 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
       <h3 class="sub-heading" style="margin-top: 34px;">Improve AlphaApollo with AlphaHebe</h3>
       <figure class="acad-figure">
         <div class="fig-frame">
-          <button type="button" class="fig-zoom-btn" data-zoom-caption="Figure 3. Apollo recorded best results: mean and sample standard deviation over three seeds from the 28 November 2026, 00:40 HKT snapshot. The fixed baseline is gray and Hebe methods use green shades; axis breaks mark truncated y-axes.">
+          <button type="button" class="fig-zoom-btn" data-zoom-caption="Figure 3. Apollo recorded best results: mean and sample standard deviation over three seeds. The fixed baseline is gray and Hebe methods use green shades; axis breaks mark truncated y-axes.">
             ${apolloResultsChart}
             <span class="zoom-badge">Enlarge figure ⤢</span>
           </button>
         </div>
-        <figcaption><strong>Figure 3.</strong> Apollo recorded best results: mean ± sample SD over three seeds from the 28 November 2026, 00:40 HKT snapshot. Fixed baseline is gray; Hebe methods use green shades; axis breaks mark truncated y-axes.</figcaption>
+        <figcaption><strong>Figure 3.</strong> Apollo recorded best results: mean ± sample SD over three seeds. Fixed baseline is gray; Hebe methods use green shades; axis breaks mark truncated y-axes.</figcaption>
       </figure>
 
       <div class="protocol-box">
-        <div class="protocol-title">Evaluation protocol and snapshot notes</div>
+        <div class="protocol-title">Evaluation protocol</div>
         <ul class="protocol-list">
           <li><strong>Aggregation &amp; baseline:</strong> Every score includes the verified initial solution at round 0 and reports mean ± sample SD across seeds 0, 1, and 2. Axis breaks indicate truncated y-axes.</li>
-          <li><strong>Apollo snapshot status:</strong> Figure 3 reflects the 28 November 2026, 00:40 HKT snapshot.</li>
           <li><strong>Protocol links:</strong> See <a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/guides/benchmarks.md#task-assets-and-scoring" target="_blank" rel="noopener">Benchmark setup</a> and <a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/reference/validation.md" target="_blank" rel="noopener">Validation scope</a> for task assets, scorer prerequisites, and validation boundaries.</li>
         </ul>
       </div>
