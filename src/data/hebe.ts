@@ -51,7 +51,7 @@ export const hebe: ProjectContent = {
     {label: 'Architecture', href: doc('architecture/ownership.md')},
     {label: 'API', href: doc('reference/public-api.md')},
     {label: 'Development', href: doc('development/README.md')},
-    {label: 'Validation scope', href: doc('reference/validation.md')},
+    {label: 'Validation scope', href: 'https://github.com/tmlr-group/AlphaHebe/blob/a7d34248bdbaa51c78eba44f25707cb3e480994b/docs/reference/validation.md'},
     {label: 'Release notes', href: doc('release-notes.md')},
     {label: 'Apache 2.0', href: `${repo}/blob/main/LICENSE`},
     {label: 'Third-party notices', href: `${repo}/blob/main/third_party/NOTICE.txt`},

@@ -186,7 +186,7 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
         <div class="protocol-title">Evaluation protocol</div>
         <ul class="protocol-list">
           <li><strong>Aggregation &amp; baseline:</strong> Every score includes the verified initial solution at round 0 and reports mean ± sample SD across seeds 0, 1, and 2. Axis breaks indicate truncated y-axes.</li>
-          <li><strong>Protocol links:</strong> See <a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/guides/benchmarks.md#task-assets-and-scoring" target="_blank" rel="noopener">Benchmark setup</a> and <a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/reference/validation.md" target="_blank" rel="noopener">Validation scope</a> for task assets, scorer prerequisites, and validation boundaries.</li>
+          <li><strong>Protocol links:</strong> See <a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/guides/benchmarks.md#task-assets-and-scoring" target="_blank" rel="noopener">Benchmark setup</a> and <a href="https://github.com/tmlr-group/AlphaHebe/blob/a7d34248bdbaa51c78eba44f25707cb3e480994b/docs/reference/validation.md" target="_blank" rel="noopener">Validation scope</a> for task assets, scorer prerequisites, and validation boundaries.</li>
         </ul>
       </div>
     </div>
@@ -320,7 +320,7 @@ export SKYDISCOVER_ROOT=&quot;/path/to/pinned/skydiscover&quot;</code></pre>
           <h3>Documentation index</h3>
           <ul class="clean-links">
             <li><a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/guides/quickstart.md" target="_blank" rel="noopener">Quickstart and resume</a> · <a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/guides/installation.md" target="_blank" rel="noopener">Installation guide</a></li>
-            <li><a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/guides/benchmarks.md#task-assets-and-scoring" target="_blank" rel="noopener">Benchmark setup</a> and <a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/reference/validation.md" target="_blank" rel="noopener">Validation scope</a></li>
+            <li><a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/guides/benchmarks.md#task-assets-and-scoring" target="_blank" rel="noopener">Benchmark setup</a> and <a href="https://github.com/tmlr-group/AlphaHebe/blob/a7d34248bdbaa51c78eba44f25707cb3e480994b/docs/reference/validation.md" target="_blank" rel="noopener">Validation scope</a></li>
             <li><a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/architecture/ownership.md" target="_blank" rel="noopener">Architecture</a> and <a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/reference/public-api.md" target="_blank" rel="noopener">Public API</a></li>
             <li><a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/development/README.md" target="_blank" rel="noopener">Development guide</a> and <a href="https://github.com/tmlr-group/AlphaHebe/blob/646291b12e143434a5e47195e2353e2c0e50d2e1/docs/release-notes.md" target="_blank" rel="noopener">Release notes</a></li>
           </ul>
